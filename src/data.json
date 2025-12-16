@@ -1,0 +1,1152 @@
+[
+  {
+    "id": 1,
+    "description": "Когда наконец-то наступила пятница и можно отдыхать",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "preview_url": "https://placehold.co/600x400/FF0000/FFFFFF?text=Video+1",
+    "author": {
+      "id": 101,
+      "username": "dance_queen",
+      "nickname": "Мария Иванова",
+      "avatar": "https://i.pravatar.cc/150?u=101"
+    },
+    "statistics": {
+      "likes": 15400,
+      "views": 250000,
+      "comments": 340,
+      "shares": 1200
+    },
+    "music": {
+      "id": 901,
+      "title": "Friday Mood - Original Sound",
+      "author": "Top Hits"
+    }
+  },
+  {
+    "id": 2,
+    "description": "Мой кот впервые увидел огурец и его реакция бесценна",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "preview_url": "https://placehold.co/600x400/0000FF/FFFFFF?text=Video+2",
+    "author": {
+      "id": 102,
+      "username": "cat_lover_99",
+      "nickname": "Барсик и Ко",
+      "avatar": "https://i.pravatar.cc/150?u=102"
+    },
+    "statistics": {
+      "likes": 89000,
+      "views": 1200000,
+      "comments": 5600,
+      "shares": 4300
+    },
+    "music": {
+      "id": 902,
+      "title": "Funny Cats Compilation",
+      "author": "Meow Sounds"
+    }
+  },
+  {
+    "id": 3,
+    "description": "Готовим быстрый завтрак за 5 минут рецепт внутри",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "preview_url": "https://placehold.co/600x400/008000/FFFFFF?text=Video+3",
+    "author": {
+      "id": 103,
+      "username": "chef_alex",
+      "nickname": "Алексей Повар",
+      "avatar": "https://i.pravatar.cc/150?u=103"
+    },
+    "statistics": {
+      "likes": 4500,
+      "views": 67000,
+      "comments": 120,
+      "shares": 800
+    },
+    "music": {
+      "id": 903,
+      "title": "Cooking Jazz",
+      "author": "Relax Music"
+    }
+  },
+  {
+    "id": 4,
+    "description": "Тот самый момент когда забыл закрыть скобку в коде",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "preview_url": "https://placehold.co/600x400/FFFF00/000000?text=Video+4",
+    "author": {
+      "id": 104,
+      "username": "dev_humor",
+      "nickname": "IT Шутки",
+      "avatar": "https://i.pravatar.cc/150?u=104"
+    },
+    "statistics": {
+      "likes": 23000,
+      "views": 340000,
+      "comments": 900,
+      "shares": 5000
+    },
+    "music": {
+      "id": 904,
+      "title": "Error Sound 404",
+      "author": "System"
+    }
+  },
+  {
+    "id": 5,
+    "description": "Красивый закат на берегу моря в Сочи",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "preview_url": "https://placehold.co/600x400/800080/FFFFFF?text=Video+5",
+    "author": {
+      "id": 105,
+      "username": "travel_dream",
+      "nickname": "Путешествия по РФ",
+      "avatar": "https://i.pravatar.cc/150?u=105"
+    },
+    "statistics": {
+      "likes": 1200,
+      "views": 15000,
+      "comments": 45,
+      "shares": 100
+    },
+    "music": {
+      "id": 905,
+      "title": "Ocean Breeze",
+      "author": "Nature Sounds"
+    }
+  },
+  {
+    "id": 6,
+    "description": "Проверка лайфхака с зубной пастой работает или нет",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "preview_url": "https://placehold.co/600x400/FFA500/FFFFFF?text=Video+6",
+    "author": {
+      "id": 106,
+      "username": "lifehack_tester",
+      "nickname": "Проверяльщик",
+      "avatar": "https://i.pravatar.cc/150?u=106"
+    },
+    "statistics": {
+      "likes": 56000,
+      "views": 890000,
+      "comments": 2300,
+      "shares": 1500
+    },
+    "music": {
+      "id": 906,
+      "title": "Suspense Music",
+      "author": "Mystery"
+    }
+  },
+  {
+    "id": 7,
+    "description": "Моя тренировка ног в зале день 1",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "preview_url": "https://placehold.co/600x400/00FFFF/000000?text=Video+7",
+    "author": {
+      "id": 107,
+      "username": "fitness_gym",
+      "nickname": "Спорт Лайф",
+      "avatar": "https://i.pravatar.cc/150?u=107"
+    },
+    "statistics": {
+      "likes": 3400,
+      "views": 50000,
+      "comments": 120,
+      "shares": 40
+    },
+    "music": {
+      "id": 907,
+      "title": "Power Workout",
+      "author": "Gym Music"
+    }
+  },
+  {
+    "id": 8,
+    "description": "Распаковка посылки с известного маркетплейса",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "preview_url": "https://placehold.co/600x400/FF00FF/FFFFFF?text=Video+8",
+    "author": {
+      "id": 108,
+      "username": "shopping_girl",
+      "nickname": "Аня Распаковка",
+      "avatar": "https://i.pravatar.cc/150?u=108"
+    },
+    "statistics": {
+      "likes": 7800,
+      "views": 110000,
+      "comments": 340,
+      "shares": 200
+    },
+    "music": {
+      "id": 908,
+      "title": "Cute Pop",
+      "author": "Backgrounds"
+    }
+  },
+  {
+    "id": 9,
+    "description": "Учу собаку команде сидеть за 10 минут",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "preview_url": "https://placehold.co/600x400/808000/FFFFFF?text=Video+9",
+    "author": {
+      "id": 109,
+      "username": "dog_training",
+      "nickname": "Кинолог Макс",
+      "avatar": "https://i.pravatar.cc/150?u=109"
+    },
+    "statistics": {
+      "likes": 15000,
+      "views": 220000,
+      "comments": 560,
+      "shares": 1200
+    },
+    "music": {
+      "id": 909,
+      "title": "Happy Whistle",
+      "author": "Tunes"
+    }
+  },
+  {
+    "id": 10,
+    "description": "Как правильно наносить макияж советы визажиста",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "preview_url": "https://placehold.co/600x400/008080/FFFFFF?text=Video+10",
+    "author": {
+      "id": 110,
+      "username": "beauty_blog",
+      "nickname": "Елена Бьюти",
+      "avatar": "https://i.pravatar.cc/150?u=110"
+    },
+    "statistics": {
+      "likes": 9200,
+      "views": 145000,
+      "comments": 230,
+      "shares": 890
+    },
+    "music": {
+      "id": 910,
+      "title": "Fashion Week",
+      "author": "Runway"
+    }
+  },
+  {
+    "id": 11,
+    "description": "Рисую портрет случайного прохожего в метро",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "preview_url": "https://placehold.co/600x400/800000/FFFFFF?text=Video+11",
+    "author": {
+      "id": 111,
+      "username": "art_street",
+      "nickname": "Уличный Художник",
+      "avatar": "https://i.pravatar.cc/150?u=111"
+    },
+    "statistics": {
+      "likes": 112000,
+      "views": 3000000,
+      "comments": 4500,
+      "shares": 10000
+    },
+    "music": {
+      "id": 911,
+      "title": "Calm Piano",
+      "author": "Mozart Remixed"
+    }
+  },
+  {
+    "id": 12,
+    "description": "Обзор новой модели телефона честное мнение",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "preview_url": "https://placehold.co/600x400/000080/FFFFFF?text=Video+12",
+    "author": {
+      "id": 112,
+      "username": "tech_geek",
+      "nickname": "Техно Гик",
+      "avatar": "https://i.pravatar.cc/150?u=112"
+    },
+    "statistics": {
+      "likes": 6700,
+      "views": 98000,
+      "comments": 450,
+      "shares": 120
+    },
+    "music": {
+      "id": 912,
+      "title": "Cyberpunk Beats",
+      "author": "Future"
+    }
+  },
+  {
+    "id": 13,
+    "description": "Как выучить английский за месяц мои методы",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "preview_url": "https://placehold.co/600x400/C0C0C0/000000?text=Video+13",
+    "author": {
+      "id": 113,
+      "username": "english_easy",
+      "nickname": "English with Kate",
+      "avatar": "https://i.pravatar.cc/150?u=113"
+    },
+    "statistics": {
+      "likes": 18000,
+      "views": 250000,
+      "comments": 300,
+      "shares": 4000
+    },
+    "music": {
+      "id": 913,
+      "title": "Study Lofi",
+      "author": "ChilledCow"
+    }
+  },
+  {
+    "id": 14,
+    "description": "Смешная нарезка приколов с детьми",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "preview_url": "https://placehold.co/600x400/FFD700/000000?text=Video+14",
+    "author": {
+      "id": 114,
+      "username": "kids_fun",
+      "nickname": "Детский Сад",
+      "avatar": "https://i.pravatar.cc/150?u=114"
+    },
+    "statistics": {
+      "likes": 45000,
+      "views": 600000,
+      "comments": 1200,
+      "shares": 5600
+    },
+    "music": {
+      "id": 914,
+      "title": "Baby Laugh",
+      "author": "SoundFX"
+    }
+  },
+  {
+    "id": 15,
+    "description": "Дрифт на зимней дороге на жигулях",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "preview_url": "https://placehold.co/600x400/A52A2A/FFFFFF?text=Video+15",
+    "author": {
+      "id": 115,
+      "username": "auto_sport",
+      "nickname": "Гонщик Нелегальный",
+      "avatar": "https://i.pravatar.cc/150?u=115"
+    },
+    "statistics": {
+      "likes": 8900,
+      "views": 134000,
+      "comments": 670,
+      "shares": 2300
+    },
+    "music": {
+      "id": 915,
+      "title": "Phonk Drift",
+      "author": "Street Racing"
+    }
+  },
+  {
+    "id": 16,
+    "description": "Мой уход за волосами бюджетные средства",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "preview_url": "https://placehold.co/600x400/FFC0CB/000000?text=Video+16",
+    "author": {
+      "id": 116,
+      "username": "hair_style",
+      "nickname": "Рапунцель",
+      "avatar": "https://i.pravatar.cc/150?u=116"
+    },
+    "statistics": {
+      "likes": 5400,
+      "views": 78000,
+      "comments": 150,
+      "shares": 900
+    },
+    "music": {
+      "id": 916,
+      "title": "Girly Pop",
+      "author": "Stars"
+    }
+  },
+  {
+    "id": 17,
+    "description": "Танцую тренд этого месяца повторяйте за мной",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "preview_url": "https://placehold.co/600x400/4B0082/FFFFFF?text=Video+17",
+    "author": {
+      "id": 117,
+      "username": "dancer_pro",
+      "nickname": "Танцы ТНТ",
+      "avatar": "https://i.pravatar.cc/150?u=117"
+    },
+    "statistics": {
+      "likes": 125000,
+      "views": 1500000,
+      "comments": 3400,
+      "shares": 8000
+    },
+    "music": {
+      "id": 917,
+      "title": "Viral Hit 2024",
+      "author": "Top Charts"
+    }
+  },
+  {
+    "id": 18,
+    "description": "Что находится в моей сумке",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "preview_url": "https://placehold.co/600x400/F0E68C/000000?text=Video+18",
+    "author": {
+      "id": 118,
+      "username": "lifestyle_maria",
+      "nickname": "Мария Лайф",
+      "avatar": "https://i.pravatar.cc/150?u=118"
+    },
+    "statistics": {
+      "likes": 3200,
+      "views": 45000,
+      "comments": 80,
+      "shares": 30
+    },
+    "music": {
+      "id": 918,
+      "title": "Aesthetic Music",
+      "author": "Vibes"
+    }
+  },
+  {
+    "id": 19,
+    "description": "Как сделать крутое фото на телефон",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "preview_url": "https://placehold.co/600x400/2F4F4F/FFFFFF?text=Video+19",
+    "author": {
+      "id": 119,
+      "username": "photo_mobile",
+      "nickname": "Мобильный Фотограф",
+      "avatar": "https://i.pravatar.cc/150?u=119"
+    },
+    "statistics": {
+      "likes": 14500,
+      "views": 200000,
+      "comments": 250,
+      "shares": 3400
+    },
+    "music": {
+      "id": 919,
+      "title": "Click Flash",
+      "author": "Cameras"
+    }
+  },
+  {
+    "id": 20,
+    "description": "Пранк над другом с водой и стаканом",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "preview_url": "https://placehold.co/600x400/DC143C/FFFFFF?text=Video+20",
+    "author": {
+      "id": 120,
+      "username": "prank_master",
+      "nickname": "Пранкер Витя",
+      "avatar": "https://i.pravatar.cc/150?u=120"
+    },
+    "statistics": {
+      "likes": 67000,
+      "views": 900000,
+      "comments": 1500,
+      "shares": 4500
+    },
+    "music": {
+      "id": 920,
+      "title": "Sneaky Snitch",
+      "author": "Kevin MacLeod"
+    }
+  },
+  {
+    "id": 21,
+    "description": "История о том как я опоздал на самолет",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "preview_url": "https://placehold.co/600x400/FF4500/FFFFFF?text=Video+21",
+    "author": {
+      "id": 121,
+      "username": "story_time",
+      "nickname": "Истории из жизни",
+      "avatar": "https://i.pravatar.cc/150?u=121"
+    },
+    "statistics": {
+      "likes": 9800,
+      "views": 130000,
+      "comments": 450,
+      "shares": 200
+    },
+    "music": {
+      "id": 921,
+      "title": "Sad Violin",
+      "author": "Orchestra"
+    }
+  },
+  {
+    "id": 22,
+    "description": "Играю на гитаре известную мелодию угадайте какую",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "preview_url": "https://placehold.co/600x400/2E8B57/FFFFFF?text=Video+22",
+    "author": {
+      "id": 122,
+      "username": "guitar_hero",
+      "nickname": "Музыкант Олег",
+      "avatar": "https://i.pravatar.cc/150?u=122"
+    },
+    "statistics": {
+      "likes": 5600,
+      "views": 70000,
+      "comments": 900,
+      "shares": 150
+    },
+    "music": {
+      "id": 922,
+      "title": "Original Sound",
+      "author": "Музыкант Олег"
+    }
+  },
+  {
+    "id": 23,
+    "description": "Подборка лучших фильмов ужасов на вечер",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "preview_url": "https://placehold.co/600x400/191970/FFFFFF?text=Video+23",
+    "author": {
+      "id": 123,
+      "username": "movie_fan",
+      "nickname": "Кинообзор",
+      "avatar": "https://i.pravatar.cc/150?u=123"
+    },
+    "statistics": {
+      "likes": 23000,
+      "views": 450000,
+      "comments": 670,
+      "shares": 8900
+    },
+    "music": {
+      "id": 923,
+      "title": "Scary Ambiance",
+      "author": "Horror"
+    }
+  },
+  {
+    "id": 24,
+    "description": "Как я делаю уроки когда ничего не понимаю",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "preview_url": "https://placehold.co/600x400/DAA520/FFFFFF?text=Video+24",
+    "author": {
+      "id": 124,
+      "username": "school_boy",
+      "nickname": "Школьник",
+      "avatar": "https://i.pravatar.cc/150?u=124"
+    },
+    "statistics": {
+      "likes": 34000,
+      "views": 500000,
+      "comments": 1200,
+      "shares": 2300
+    },
+    "music": {
+      "id": 924,
+      "title": "Confused Math Lady",
+      "author": "Meme Sounds"
+    }
+  },
+  {
+    "id": 25,
+    "description": "Красивая природа Алтая путешествие на машине",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "preview_url": "https://placehold.co/600x400/556B2F/FFFFFF?text=Video+25",
+    "author": {
+      "id": 125,
+      "username": "altay_trip",
+      "nickname": "Алтай Тур",
+      "avatar": "https://i.pravatar.cc/150?u=125"
+    },
+    "statistics": {
+      "likes": 1100,
+      "views": 23000,
+      "comments": 56,
+      "shares": 80
+    },
+    "music": {
+      "id": 925,
+      "title": "Mountain Wind",
+      "author": "Nature"
+    }
+  },
+  {
+    "id": 26,
+    "description": "Мастер класс по лепке из глины",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "preview_url": "https://placehold.co/600x400/D2691E/FFFFFF?text=Video+26",
+    "author": {
+      "id": 126,
+      "username": "pottery_art",
+      "nickname": "Керамика",
+      "avatar": "https://i.pravatar.cc/150?u=126"
+    },
+    "statistics": {
+      "likes": 7800,
+      "views": 90000,
+      "comments": 120,
+      "shares": 400
+    },
+    "music": {
+      "id": 926,
+      "title": "Relaxing Clay",
+      "author": "Art Music"
+    }
+  },
+  {
+    "id": 27,
+    "description": "Как почистить белые кроссовки",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "preview_url": "https://placehold.co/600x400/F5F5F5/000000?text=Video+27",
+    "author": {
+      "id": 127,
+      "username": "sneakers_head",
+      "nickname": "Чистота Обуви",
+      "avatar": "https://i.pravatar.cc/150?u=127"
+    },
+    "statistics": {
+      "likes": 45000,
+      "views": 800000,
+      "comments": 670,
+      "shares": 12000
+    },
+    "music": {
+      "id": 927,
+      "title": "Fresh Kicks",
+      "author": "Hip Hop"
+    }
+  },
+  {
+    "id": 28,
+    "description": "Мой попугай разговаривает лучше меня",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "preview_url": "https://placehold.co/600x400/00FF7F/000000?text=Video+28",
+    "author": {
+      "id": 128,
+      "username": "parrot_kesha",
+      "nickname": "Кеша Говорун",
+      "avatar": "https://i.pravatar.cc/150?u=128"
+    },
+    "statistics": {
+      "likes": 32000,
+      "views": 450000,
+      "comments": 890,
+      "shares": 2300
+    },
+    "music": {
+      "id": 928,
+      "title": "Bird Sounds",
+      "author": "Nature"
+    }
+  },
+  {
+    "id": 29,
+    "description": "Сборка игрового ПК за 100 тысяч рублей",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "preview_url": "https://placehold.co/600x400/4169E1/FFFFFF?text=Video+29",
+    "author": {
+      "id": 129,
+      "username": "pc_build",
+      "nickname": "Железо ПК",
+      "avatar": "https://i.pravatar.cc/150?u=129"
+    },
+    "statistics": {
+      "likes": 18000,
+      "views": 230000,
+      "comments": 1500,
+      "shares": 340
+    },
+    "music": {
+      "id": 929,
+      "title": "Techno Build",
+      "author": "Matrix"
+    }
+  },
+  {
+    "id": 30,
+    "description": "Топ 3 книги которые изменили мою жизнь",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "preview_url": "https://placehold.co/600x400/D8BFD8/000000?text=Video+30",
+    "author": {
+      "id": 130,
+      "username": "book_worm",
+      "nickname": "Книжный Червь",
+      "avatar": "https://i.pravatar.cc/150?u=130"
+    },
+    "statistics": {
+      "likes": 9500,
+      "views": 110000,
+      "comments": 450,
+      "shares": 2300
+    },
+    "music": {
+      "id": 930,
+      "title": "Library Silence",
+      "author": "Focus"
+    }
+  },
+  {
+    "id": 31,
+    "description": "Рисую стрелки с первой попытки магия",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "preview_url": "https://placehold.co/600x400/FF69B4/FFFFFF?text=Video+31",
+    "author": {
+      "id": 131,
+      "username": "makeup_guru",
+      "nickname": "Макияж Профи",
+      "avatar": "https://i.pravatar.cc/150?u=131"
+    },
+    "statistics": {
+      "likes": 5600,
+      "views": 80000,
+      "comments": 230,
+      "shares": 450
+    },
+    "music": {
+      "id": 931,
+      "title": "Beauty Beat",
+      "author": "Glamour"
+    }
+  },
+  {
+    "id": 32,
+    "description": "Когда попросил друга сфоткать нормально",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "preview_url": "https://placehold.co/600x400/8B4513/FFFFFF?text=Video+32",
+    "author": {
+      "id": 132,
+      "username": "memes_daily",
+      "nickname": "Ежедневный Мем",
+      "avatar": "https://i.pravatar.cc/150?u=132"
+    },
+    "statistics": {
+      "likes": 78000,
+      "views": 1000000,
+      "comments": 2300,
+      "shares": 5600
+    },
+    "music": {
+      "id": 932,
+      "title": "Oh No",
+      "author": "Capone"
+    }
+  },
+  {
+    "id": 33,
+    "description": "Уборка в комнате до и после удовлетворение",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "preview_url": "https://placehold.co/600x400/F0F8FF/000000?text=Video+33",
+    "author": {
+      "id": 133,
+      "username": "cleaning_lady",
+      "nickname": "Уборка Дома",
+      "avatar": "https://i.pravatar.cc/150?u=133"
+    },
+    "statistics": {
+      "likes": 12000,
+      "views": 250000,
+      "comments": 150,
+      "shares": 400
+    },
+    "music": {
+      "id": 933,
+      "title": "Sparkle Sound",
+      "author": "Clean"
+    }
+  },
+  {
+    "id": 34,
+    "description": "Как открыть бутылку вина без штопора",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "preview_url": "https://placehold.co/600x400/800000/FFFFFF?text=Video+34",
+    "author": {
+      "id": 134,
+      "username": "party_hacks",
+      "nickname": "Вечеринка",
+      "avatar": "https://i.pravatar.cc/150?u=134"
+    },
+    "statistics": {
+      "likes": 45000,
+      "views": 670000,
+      "comments": 890,
+      "shares": 3400
+    },
+    "music": {
+      "id": 934,
+      "title": "Party Rock",
+      "author": "LMFAO"
+    }
+  },
+  {
+    "id": 35,
+    "description": "Милый щенок корги спит смешная поза",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "preview_url": "https://placehold.co/600x400/CD853F/FFFFFF?text=Video+35",
+    "author": {
+      "id": 135,
+      "username": "corgi_butt",
+      "nickname": "Корги Фан",
+      "avatar": "https://i.pravatar.cc/150?u=135"
+    },
+    "statistics": {
+      "likes": 98000,
+      "views": 1500000,
+      "comments": 3400,
+      "shares": 6700
+    },
+    "music": {
+      "id": 935,
+      "title": "Lullaby",
+      "author": "Sleepy"
+    }
+  },
+  {
+    "id": 36,
+    "description": "Секретные функции айфона о которых вы не знали",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "preview_url": "https://placehold.co/600x400/708090/FFFFFF?text=Video+36",
+    "author": {
+      "id": 136,
+      "username": "apple_insider",
+      "nickname": "Яблочный Блог",
+      "avatar": "https://i.pravatar.cc/150?u=136"
+    },
+    "statistics": {
+      "likes": 56000,
+      "views": 780000,
+      "comments": 1200,
+      "shares": 9000
+    },
+    "music": {
+      "id": 936,
+      "title": "Tech News",
+      "author": "Daily"
+    }
+  },
+  {
+    "id": 37,
+    "description": "Как я похудел на 10 кг история успеха",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "preview_url": "https://placehold.co/600x400/32CD32/FFFFFF?text=Video+37",
+    "author": {
+      "id": 137,
+      "username": "diet_motivation",
+      "nickname": "Мотивация ЗОЖ",
+      "avatar": "https://i.pravatar.cc/150?u=137"
+    },
+    "statistics": {
+      "likes": 23000,
+      "views": 340000,
+      "comments": 900,
+      "shares": 1200
+    },
+    "music": {
+      "id": 937,
+      "title": "Rocky Theme",
+      "author": "Movie"
+    }
+  },
+  {
+    "id": 38,
+    "description": "Рисунок на кофе латте арт для новичков",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "preview_url": "https://placehold.co/600x400/8B0000/FFFFFF?text=Video+38",
+    "author": {
+      "id": 138,
+      "username": "barista_tom",
+      "nickname": "Том Бариста",
+      "avatar": "https://i.pravatar.cc/150?u=138"
+    },
+    "statistics": {
+      "likes": 4500,
+      "views": 67000,
+      "comments": 80,
+      "shares": 230
+    },
+    "music": {
+      "id": 938,
+      "title": "Coffee Jazz",
+      "author": "Cafe"
+    }
+  },
+  {
+    "id": 39,
+    "description": "Прыжок с парашютом от первого лица",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "preview_url": "https://placehold.co/600x400/00BFFF/FFFFFF?text=Video+39",
+    "author": {
+      "id": 139,
+      "username": "extreme_life",
+      "nickname": "Экстремал",
+      "avatar": "https://i.pravatar.cc/150?u=139"
+    },
+    "statistics": {
+      "likes": 11000,
+      "views": 150000,
+      "comments": 450,
+      "shares": 670
+    },
+    "music": {
+      "id": 939,
+      "title": "Wind Noise",
+      "author": "Nature"
+    }
+  },
+  {
+    "id": 40,
+    "description": "Как сделать слайм своими руками",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "preview_url": "https://placehold.co/600x400/EE82EE/000000?text=Video+40",
+    "author": {
+      "id": 140,
+      "username": "slime_maker",
+      "nickname": "Слаймы Тут",
+      "avatar": "https://i.pravatar.cc/150?u=140"
+    },
+    "statistics": {
+      "likes": 8900,
+      "views": 130000,
+      "comments": 230,
+      "shares": 560
+    },
+    "music": {
+      "id": 940,
+      "title": "Squishy Pop",
+      "author": "Toys"
+    }
+  },
+  {
+    "id": 41,
+    "description": "Реакция бабушки на виртуальную реальность",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "preview_url": "https://placehold.co/600x400/778899/FFFFFF?text=Video+41",
+    "author": {
+      "id": 141,
+      "username": "family_fun",
+      "nickname": "Веселая Семейка",
+      "avatar": "https://i.pravatar.cc/150?u=141"
+    },
+    "statistics": {
+      "likes": 67000,
+      "views": 890000,
+      "comments": 1500,
+      "shares": 4500
+    },
+    "music": {
+      "id": 941,
+      "title": "Laugh Track",
+      "author": "TV"
+    }
+  },
+  {
+    "id": 42,
+    "description": "Строим дом в Майнкрафте таймлапс",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "preview_url": "https://placehold.co/600x400/006400/FFFFFF?text=Video+42",
+    "author": {
+      "id": 142,
+      "username": "minecraft_pro",
+      "nickname": "Кубический Мир",
+      "avatar": "https://i.pravatar.cc/150?u=142"
+    },
+    "statistics": {
+      "likes": 12000,
+      "views": 200000,
+      "comments": 450,
+      "shares": 890
+    },
+    "music": {
+      "id": 942,
+      "title": "C418 Sweden",
+      "author": "Minecraft OST"
+    }
+  },
+  {
+    "id": 43,
+    "description": "Трюки на скейтборде в парке",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "preview_url": "https://placehold.co/600x400/696969/FFFFFF?text=Video+43",
+    "author": {
+      "id": 143,
+      "username": "skater_boy",
+      "nickname": "Скейт Жизнь",
+      "avatar": "https://i.pravatar.cc/150?u=143"
+    },
+    "statistics": {
+      "likes": 5600,
+      "views": 80000,
+      "comments": 120,
+      "shares": 340
+    },
+    "music": {
+      "id": 943,
+      "title": "Punk Rock",
+      "author": "Skate"
+    }
+  },
+  {
+    "id": 44,
+    "description": "Как красиво упаковать подарок",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "preview_url": "https://placehold.co/600x400/FF1493/FFFFFF?text=Video+44",
+    "author": {
+      "id": 144,
+      "username": "gift_ideas",
+      "nickname": "Подарки Всем",
+      "avatar": "https://i.pravatar.cc/150?u=144"
+    },
+    "statistics": {
+      "likes": 8900,
+      "views": 120000,
+      "comments": 150,
+      "shares": 2300
+    },
+    "music": {
+      "id": 944,
+      "title": "Christmas Bells",
+      "author": "Holidays"
+    }
+  },
+  {
+    "id": 45,
+    "description": "Мой день в университете влог студента",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "preview_url": "https://placehold.co/600x400/4682B4/FFFFFF?text=Video+45",
+    "author": {
+      "id": 145,
+      "username": "student_vlog",
+      "nickname": "Студент ВШЭ",
+      "avatar": "https://i.pravatar.cc/150?u=145"
+    },
+    "statistics": {
+      "likes": 3400,
+      "views": 50000,
+      "comments": 80,
+      "shares": 100
+    },
+    "music": {
+      "id": 945,
+      "title": "Morning Routine",
+      "author": "Vlog Music"
+    }
+  },
+  {
+    "id": 46,
+    "description": "Эксперимент с колой и ментосом замедленная съемка",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "preview_url": "https://placehold.co/600x400/00008B/FFFFFF?text=Video+46",
+    "author": {
+      "id": 146,
+      "username": "science_lab",
+      "nickname": "Наука Детям",
+      "avatar": "https://i.pravatar.cc/150?u=146"
+    },
+    "statistics": {
+      "likes": 78000,
+      "views": 900000,
+      "comments": 2300,
+      "shares": 5600
+    },
+    "music": {
+      "id": 946,
+      "title": "Explosion Sound",
+      "author": "FX"
+    }
+  },
+  {
+    "id": 47,
+    "description": "Как научиться свистеть пальцами",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+    "preview_url": "https://placehold.co/600x400/FFDAB9/000000?text=Video+47",
+    "author": {
+      "id": 147,
+      "username": "skills_share",
+      "nickname": "Умелые Руки",
+      "avatar": "https://i.pravatar.cc/150?u=147"
+    },
+    "statistics": {
+      "likes": 12000,
+      "views": 180000,
+      "comments": 560,
+      "shares": 1200
+    },
+    "music": {
+      "id": 947,
+      "title": "Whistle Song",
+      "author": "Flo Rida"
+    }
+  },
+  {
+    "id": 48,
+    "description": "Пробую самую острую лапшу в мире",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+    "preview_url": "https://placehold.co/600x400/FF4500/000000?text=Video+48",
+    "author": {
+      "id": 148,
+      "username": "food_challenge",
+      "nickname": "Острая Еда",
+      "avatar": "https://i.pravatar.cc/150?u=148"
+    },
+    "statistics": {
+      "likes": 45000,
+      "views": 600000,
+      "comments": 1500,
+      "shares": 3400
+    },
+    "music": {
+      "id": 948,
+      "title": "Fire Burning",
+      "author": "Sean Kingston"
+    }
+  },
+  {
+    "id": 49,
+    "description": "Красивый макияж на хэллоуин туториал",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+    "preview_url": "https://placehold.co/600x400/800080/000000?text=Video+49",
+    "author": {
+      "id": 149,
+      "username": "halloween_queen",
+      "nickname": "Королева Ужаса",
+      "avatar": "https://i.pravatar.cc/150?u=149"
+    },
+    "statistics": {
+      "likes": 23000,
+      "views": 300000,
+      "comments": 670,
+      "shares": 1500
+    },
+    "music": {
+      "id": 949,
+      "title": "This Is Halloween",
+      "author": "Marilyn Manson"
+    }
+  },
+  {
+    "id": 50,
+    "description": "Прощание с летом лучшие моменты",
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "preview_url": "https://placehold.co/600x400/FF8C00/FFFFFF?text=Video+50",
+    "author": {
+      "id": 150,
+      "username": "summer_vibes",
+      "nickname": "Лето Навсегда",
+      "avatar": "https://i.pravatar.cc/150?u=150"
+    },
+    "statistics": {
+      "likes": 11000,
+      "views": 150000,
+      "comments": 340,
+      "shares": 890
+    },
+    "music": {
+      "id": 950,
+      "title": "Summer Sadness",
+      "author": "Lana Del Rey"
+    }
+  }
+]

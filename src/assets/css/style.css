@@ -1,0 +1,608 @@
+@import url('https://fonts.googleapis.com/css2?family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap');
+
+/* style.css */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    box-sizing: border-box;
+    font-family: 'TikTok+Sans', sans-serif;
+}
+
+body {
+    background-color: #f1f1f1;
+    /* Светлый фон для основного контента */
+    color: #000;
+}
+
+/* --- ОСНОВНАЯ СТРУКТУРА ПРИЛОЖЕНИЯ --- */
+
+.app-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: white;
+    overflow-y: auto; /* Для прокрутки контента если нужно */
+}
+
+/* --- HEADER STYLES (Верхняя панель) --- */
+
+.header {
+    background-color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    flex-shrink: 0; /* Чтобы хедер не сжимался */
+    z-index: 100;
+}
+
+.header-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.header-nav a{
+    color: white;
+}
+
+.header-nav-item {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 30px;
+    transition: background 0.2s;
+}
+
+.header-nav-item:hover {
+    background-color: rgb(29, 29, 29);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    background-color: #1a1a1a;
+    padding: 7px;
+    border-radius: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.kk{
+    background-color: rgb(29, 29, 29);
+}
+
+.ll{
+    display: flex;
+    padding-right: 20px;
+    gap: 17px;
+    padding-top: 3px;
+}
+
+.ff{
+    border-right: 1px solid #ffffff;
+    padding-right: 17px;
+}
+
+.upload-btn {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* --- SIDEBAR STYLES (Левое меню) --- */
+
+.sidebar {
+    width: 240px;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    padding: 16px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Логотип */
+.sidebar-logo {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    padding-left: 10px;
+}
+
+/* Поиск */
+.sidebar-search {
+    margin-bottom: 20px;
+}
+
+.sidebar-search form {
+    background-color: #2f2f2f;
+    border-radius: 99px;
+    display: flex;
+    align-items: center;
+    padding: 8px 16px;
+}
+
+.sidebar-search input {
+    background: transparent;
+    border: none;
+    color: white;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.sidebar-search button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #888;
+}
+
+/* Навигация */
+.sidebar-nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #2f2f2f;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.nav-item:hover {
+    background-color: #1a1a1a;
+}
+
+.nav-item.active {
+    color: #fe2c55;
+    /* Красный цвет активного элемента */
+}
+
+.nav-item .icon {
+    font-size: 20px;
+    width: 24px;
+    text-align: center;
+}
+
+.icon{
+    padding-top: 3px;
+}
+
+.gg{
+    color: white;
+}
+
+
+/* Кнопка Войти */
+.login-section {
+    margin-bottom: 20px;
+}
+
+/* Кнопка "Войти" в сайдбаре */
+.login-btn-sidebar {
+    width: 100%;
+    background-color: #fe2c55;
+    color: white;
+    border: none;
+    padding: 12px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.login-btn-sidebar:hover {
+    background-color: #ef2950;
+}
+
+/* Футер сайдбара */
+.sidebar-footer {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sidebar-footer a {
+    color: #888;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.copyright {
+    color: #555;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* --- VIDEO LIST STYLES (Сетка видео) --- */
+
+.video-list-grid {
+    display: grid;
+    /* Изменил на 5 колонок, чтобы блоки были шире (как на большинстве платформ),
+       но вы можете оставить 6, если это требование */
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px 12px;
+    /* Увеличим вертикальный отступ, чтобы инфо автора не сливалась */
+}
+
+.video-card-new {
+    position: relative;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 4px;
+    /* Отношение сторон 9:16 (высота = 1.6 * ширина) */
+    padding-top: 177.77%;
+    /* Добавим скругление только тут */
+    border-radius: 8px;
+    /* Немного увеличим радиус для лучшего вида */
+    margin-bottom: 8px;
+    /* Отступ между видео и информацией об авторе */
+}
+
+.video-card-new .video-card-preview {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-card-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    /* Градиент или темный фон для читаемости текста */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
+    color: white;
+    z-index: 10;
+    /* Убираем все лишнее, оставляем только лайки */
+    display: flex;
+    justify-content: flex-start;
+    /* Лайки в левом углу */
+    align-items: flex-end;
+}
+
+/* Лайки (левый нижний угол) */
+.video-card-likes {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.video-card-likes h5 {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.like-icon {
+    font-size: 16px;
+    color: #fe2c55;
+    /* Красное сердце */
+}
+
+.video-card-nickname {
+    /* Убираем text-shadow, так как он не накладывается на видео */
+    text-shadow: none;
+    color: #ffffff;
+    /* Черный текст, так как фон белый */
+    font-size: 14px;
+    font-weight: 600;
+    padding-top: 3px;
+}
+
+.video-card-author-avatar{
+    width: 10%;
+    border-radius: 50%;
+}
+
+.video-card-author-info{
+    display: flex;
+    gap: 10px;
+}
+
+.main-content{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(0, 0, 0);
+}
+
+
+
+
+
+
+
+
+
+
+/* --- HEADER ANIMATION STYLES --- */
+.header {
+    background-color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    transition: transform 0.3s ease-in-out;
+    transform: translateY(0);
+}
+
+.header-hidden {
+    transform: translateY(-100%);
+}
+
+.header-visible {
+    transform: translateY(0);
+}
+
+/* --- MAIN CONTENT SCROLL --- */
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(0, 0, 0);
+    height: 100vh;
+    overflow: hidden; /* Важно для работы прокрутки только в main */
+}
+
+main {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+    overflow-y: auto; /* Прокрутка только внутри main */
+    -webkit-overflow-scrolling: touch; /* Для плавной прокрутки на iOS */
+}
+
+/* --- SMOOTH SCROLLING --- */
+.video-list-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px 12px;
+    will-change: transform; /* Оптимизация анимации */
+}
+
+/* --- ОСНОВНАЯ СТРУКТУРА ПРИЛОЖЕНИЯ --- */
+.app-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* --- SIDEBAR STYLES --- */
+.sidebar {
+    width: 240px;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    padding: 16px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+
+
+
+
+
+
+
+/* Добавьте в style.css */
+.header {
+    /* ... существующие стили ... */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-hidden {
+    transform: translateY(-100%);
+    box-shadow: none;
+}
+
+
+
+.header {
+    /* ... существующие стили ... */
+    transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+
+
+
+
+
+
+
+
+/* Добавьте или обновите следующие стили */
+
+:root {
+    --header-height: 70px; /* Высота хедера */
+}
+
+/* --- HEADER ANIMATION STYLES --- */
+.header {
+    background-color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border-bottom: 1px solid #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    height: var(--header-height);
+    box-sizing: border-box;
+    transition: transform 0.3s ease-in-out;
+    transform: translateY(0);
+}
+
+/* Когда хедер скрыт - полностью прозрачный */
+.header-hidden {
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none; /* Чтобы нельзя было кликнуть на скрытый хедер */
+}
+
+/* Когда хедер появляется */
+.header-visible {
+    transform: translateY(0);
+    opacity: 1;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+/* --- MAIN CONTENT WITH TRANSPARENT HEADER AREA --- */
+.main-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(0, 0, 0);
+    height: 100vh;
+    overflow: hidden;
+}
+
+main {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    
+    /* Плавная анимация отступа при скрытии/показе хедера */
+    padding-top: calc(var(--header-height) + 20px);
+    transition: padding-top 0.3s ease-in-out;
+}
+
+/* Когда хедер скрыт - отступ меньше, место хедера прозрачное (виден фон приложения) */
+.header-hidden + main {
+    padding-top: 20px;
+}
+
+/* --- ПЛАВНАЯ ПРОКРУТКА --- */
+.video-list-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px 12px;
+    will-change: transform;
+}
+
+/* --- ОСНОВНАЯ СТРУКТУРА ПРИЛОЖЕНИЯ --- */
+.app-container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* --- SIDEBAR STYLES --- */
+.sidebar {
+    width: 240px;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    padding: 16px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+/* --- SIDEBAR STYLES (Левое меню) --- */
+.sidebar {
+    width: 240px;
+    background-color: #000;
+    color: #fff;
+    min-height: 100vh;
+    padding: 16px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    
+    /* Убираем scrollbar полностью */
+    overflow-y: auto; /* Прокрутка работает */
+    scrollbar-width: none; /* Для Firefox */
+    -ms-overflow-style: none; /* Для IE и Edge */
+}
+
+/* Скрываем scrollbar в Chrome, Safari и Opera */
+.sidebar::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+    background: transparent;
+}
+
+/* Опционально: плавная прокрутка */
+.sidebar {
+    -webkit-overflow-scrolling: touch;
+}
+
+
+/* --- MAIN CONTENT - HIDE SCROLLBAR --- */
+main {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: rgb(0, 0, 0);
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    
+    /* Скрываем scrollbar */
+    scrollbar-width: none; /* Для Firefox */
+    -ms-overflow-style: none; /* Для IE и Edge */
+}
+
+/* Скрываем scrollbar в Chrome, Safari, Opera, Edge */
+main::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+    background: transparent;
+}
